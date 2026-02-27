@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu_number">
+        <ul class="menu">
+              <li><a href="index.html">Acceuil</a></li>
+        <li><a href="apropos.html">A propos</a></li>
+        <li><a href="plats.html">IMMOBILIERS</a></li>
+       
+        <li><a href="faq.html">faq</a></li>
+        </ul>
+       
+        <script>
+            var menu_toggle=document.querySelector('.menu_toggle');
+            var menu =document.querySelector('.menu');
+            menu_toggle.onclick=function(){
+               menu_toggle.classList.toggle('active');
+               menu.classList.toggle('responsive');
+            }
+        </script>
+        
+    
+    </section>
+    <section id="contact">
+        <h1 class="title">contact</h1>
+        <form action="">
+             <div class="left-right">
+                 <div class="left">  
+                     <label for="">NOM COMPLET</label>
+                     <input type="text">
+                     <label for="">OBJET</label>
+                     <input type="text">
+                     <label for="">EMAIL</label>
+                     <input type="text">
+                     <label for="">MESSAGE</label>
+                     <TEXtarea name="" id="" cols="30" rows="10"></TEXtarea>
+                 </div>  
+                 <div class="right">
+                     <label for="">NUMERO</label>
+                     <input type="text">
+                     <label for="">DATE</label>
+                     <input type="text">
+                     <label for="">AUTRES DETAILS</label>
+                     <input type="text">
+                     <LABel>ADRESSE</LABel>
+                     <input type="text">
+                     <iframe src="" frameborder="0"></iframe>
+                 </div>
+                 
+             </div>
+             <button>envoyer</button>
+             <script>
+                var menu_toggle=document.querySelector('#contact button');
+                menu_toggle.onclick=function(){
+                    alert("message envoyer avec succes")
+                }
+            </script>
+            
+            
+        </form>
+       </section>
+    
+</body>
+</html>
